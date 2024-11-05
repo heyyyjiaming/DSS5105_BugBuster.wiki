@@ -10,7 +10,7 @@ To be continued...
 | Ding Jiaming   | e1351662@u.nus.edu  |
 | Niu Muyuan     | @u.nus.edu          |
 | Wang Hao       | @u.nus.edu          |
-| Zhang Yi       | @u.nus.edu          |
+| Zhang Yi       | e1351350@u.nus.edu          |
 
 ### Subgroup B -  ESG Performance Evaluation and Analysis
 |      Name      |       Contact       |
