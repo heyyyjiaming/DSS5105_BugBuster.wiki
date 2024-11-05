@@ -1,5 +1,3 @@
-# Welcome to the DSS5105_BugBuster wiki!
-
 ## An Automatic ESG Performance Evaluation Tool
 To be continued...
 
