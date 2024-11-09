@@ -17,7 +17,7 @@ To be continued...
 | -------------- | ------------------- |
 | Bi Ying        | @u.nus.edu          | 
 | Chen Zhujun    | @u.nus.edu          |
-| Huang Yuxin    | @u.nus.edu          |
+| Huang Yuxin    | e1351678@u.nus.edu          |
 | Li Jingming    | @u.nus.edu          |
 
 
