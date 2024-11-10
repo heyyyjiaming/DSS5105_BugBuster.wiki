@@ -45,11 +45,14 @@ Once the script runs successfully, it will generate several output files:
   - **Example Output**: 
 
 
-    | Metric                   | Value         | Unit     | Year | Comments                       |
-    |--------------------------|---------------|----------|------|--------------------------------|
-    | Gender Diversity          | 50           | Male Percentage (%) | 2022 | Current employees by gender     |
-    | Gender Diversity          | 50           | Female Percentage (%) | 2022 | Current employees by gender     |
-    | Gender Diversity          | 10           | Male Percentage (%) | 2022 | New hires and turnover by gender |
+    | label                     | metric                       | unit   | year | value |
+    --------------------------|------------------------------|--------|------|-------|
+    | Greenhouse Gas Emissions  | Scope 2                     | tCO2e  | 2021 | 8500  |
+    | Energy Consumption        | Total energy consumption     | MWhs   | 2021 | 120000|
+    | Water Consumption         | Total water consumption      | ML     | 2021 | 1500  |
+
+    This table can be combined with the previous example to create a comprehensive view of the ESG data. If you need them merged or formatted 
+differently, just let me know!
 
     This table can be included in the output section of your documentation to provide clear and structured information about the extracted ESG data.
 
@@ -61,12 +64,3 @@ Once the script runs successfully, it will generate several output files:
     | Total Water Use | 150,000 L   | 2023 |
 
 These output files provide a comprehensive view of the ESG data extracted from the reports, making it easy to analyze and report on sustainability metrics.
-
-#### 3. extract.py Main Functionality
-The `extract.py` script is the main driver of the extraction process. It:
-- Loads the PDF files from the specified directory.
-- Utilizes Llama Parse to convert the PDFs to text.
-- Extracts relevant ESG content using the GPT client.
-- Organizes the extracted data into a structured format and saves it for further analysis.
-
-By following these instructions, you can easily extract ESG data from PDF reports, whether through our web interface or by running the code locally on your machine.
