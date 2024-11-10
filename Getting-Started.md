@@ -26,7 +26,7 @@
     ```
 5. Get API keys:
  - Login and get a Llama model api-key from [**https://cloud.llamaindex.ai/api-key ↗**](https://cloud.llamaindex.ai/api-key). (For converting PDF to text)
- - Login and get an Open AI api-key from [**https://platform.openai.com/settings/organization/api-keys ↗**](https://platform.openai.com/settings/organization/api-keys). (For extracting and reforming data)
+ - Login and get an Open AI api-key from [**https://platform.openai.com/settings/organization/api-keys ↗**](https://platform.openai.com/settings/organization/api-keys). (For extracting and standarding data)
  - Login and get a Serper api-key from [**https://serper.dev/login ↗**](https://serper.dev/login). (For collecting reports)
    
 - (Optional) If you are running on your computer, you can set up your OpenAI API key first. To do so, create a `.env` file in `D:/apikeys/.env` Then add the following line to the `.env` file:
@@ -36,4 +36,4 @@
      ```
 
 
-Congrats you have finished the installation!
+Congrats you have finished the installation! Now you can Open the file `/tests/ExtractPDF/extract.py` and initiate the extraction process for all PDF files located in the `data\Reports` folder.
