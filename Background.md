@@ -31,21 +31,52 @@ The Singapore Exchange (SGX) has established a framework to enhance the transpar
 
 SGX recommends several core ESG metrics that companies should consider when reporting their performance. These metrics are designed to address key areas of concern in environmental, social, and governance practices. By gathering these relevant ESG frameworks and standards, including the core metrics suggested by SGX, we can extract ESG data and store it in a standardized format. 
 
-- **Environmental Metrics**:
-  - **Greenhouse Gas Emissions**: Total emissions (Scope 1, 2, and 3) measured in CO2 equivalents.
-  - **Energy Consumption**: Total energy use across operations, including renewable energy sources.
-  - **Water Usage**: Total water withdrawal and consumption, alongside efforts for conservation.
+Our project is evaluating company's performance based on the SGX Metrics below.
 
-- **Social Metrics**:
-  - **Employee Turnover Rate**: Percentage of employees who leave the company over a specified period.
-  - **Training and Development**: Investments in employee training and professional development programs.
-  - **Community Engagement**: Initiatives undertaken to engage with and contribute to local communities.
+### Environmental Metrics
 
-- **Governance Metrics**:
-  - **Board Diversity**: Composition of the board in terms of gender, age, and other diversity factors.
-  - **Executive Compensation**: Transparency and alignment of executive pay with company performance.
-  - **Shareholder Rights**: Policies and practices that protect shareholder interests and promote engagement.
+| Topic                    | Metric                                          | Unit                      | Framework Alignment                                      | Description                                                                                                                                             |
+|--------------------------|-------------------------------------------------|---------------------------|-----------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Greenhouse Gas Emissions** | Absolute emissions by: Total, Scope 1, Scope 2, Scope 3 (if appropriate) | tCO2e                     | GRI 305-1, 305-2, 305-3, TCFD, SASB 110, WEF core          | Metric tons of carbon dioxide equivalent (tCO2e) of GHG emissions.                                                                                     |
+|                          | Emission intensities                           | tCO2e/organization-specific metrics | GRI 305-4, TCFD, SASB 110                                  | Emission intensity ratios per unit of organization-specific metrics.                                                                                   |
+| **Energy Consumption**   | Total energy consumption                        | MWhs or GJ                | GRI 302-1, TCFD, SASB 130                                  | Total energy consumption within the organization in MWhs or GJ.                                                                                        |
+|                          | Energy consumption intensity                    | MWhs or GJ/organization-specific metrics | GRI 302-3, TCFD                                           | Energy intensity ratios per unit of organization-specific metrics.                                                                                     |
+| **Water Consumption**    | Total water consumption                         | ML or m³                  | GRI 303-5, SASB 140, TCFD, WEF core metrics                 | Total water consumption in megalitres or cubic metres across all operations.                                                                           |
+|                          | Water consumption intensity                     | ML or m³/organization-specific metrics | TCFD, SASB IF-RE-140a.1                               | Water intensity ratios per unit of organization-specific metrics.                                                                                     |
+| **Waste Generation**     | Total waste generated                           | t                         | GRI 306-3, SASB 150, TCFD, WEF expanded metrics             | Total weight of waste generated in metric tons, with relevant waste composition information.                                                           |
 
+
+### Social Metrics
+
+| Topic                        | Metric                                      | Unit                      | Framework Alignment                                      | Description                                                                                                                                             |
+|------------------------------|---------------------------------------------|---------------------------|-----------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Gender Diversity**         | Current employees by gender                 | Percentage (%)            | GRI 405-1, SASB 330, WEF core metrics                     | Percentage of existing employees by gender.                                                                                                             |
+|                              | New hires and turnover by gender            | Percentage (%)            | GRI 401-1, WEF core metrics                               | Percentage of new employee hires and turnover by gender during the reporting period.                                                                    |
+| **Age-Based Diversity**      | Current employees by age groups             | Percentage (%)            | GRI 405-1, WEF core metrics                               | Percentage of existing employees by age group (under 30, 30-50, over 50).                                                                               |
+|                              | New hires and turnover by age groups        | Percentage (%)            | GRI 401-1, WEF core metrics                               | Percentage of new employee hires and turnover by age group during the reporting period.                                                                 |
+| **Employment**               | Total turnover                              | Number and Percentage (%) | GRI 401-1, SASB 310, WEF core metrics                     | Total number and rate of employee turnover during the reporting period. Definition of reporting scope should be clear.                                  |
+|                              | Total number of employees                   | Number                    | Commonly reported metric by SGX issuers, GRI 2-7          | Total number of employees at the end of the reporting period. Definition of reporting scope should be clear.                                            |
+| **Development & Training**   | Average training hours per employee         | Hours/No. of employees    | GRI 404-1, WEF core metrics                               | Average training hours per employee during the reporting period.                                                                                        |
+|                              | Average training hours per employee by gender | Hours/No. of employees    | GRI 404-1, WEF core metrics                               | Average training hours per employee by gender during the reporting period.                                                                              |
+| **Occupational Health & Safety** | Fatalities                                  | Number of cases           | GRI 403-9, WEF core metrics, MOM (Singapore), SASB 320   | Number of fatalities due to work-related injuries during the reporting period.                                                                          |
+|                              | High-consequence injuries                    | Number of cases           | GRI 403-9, WEF core metrics, MOM (Singapore)             | Number of high-consequence work-related injuries (excluding fatalities).                                                                                 |
+|                              | Recordable injuries                          | Number of cases           | GRI 403-9, WEF core metrics, MOM (Singapore), SASB 320   | Number of recordable work-related injuries during the reporting period.                                                                                 |
+|                              | Recordable work-related illnesses            | Number of cases           | GRI 403-10, WEF expanded metrics, MOM (Singapore)        | Number of recordable work-related illnesses or health conditions during the reporting period.                                                           |
+
+
+### Governance Metrics
+
+
+| Topic                 | Metric                      | Unit          | Source                                                 | Description                                                                                                                   |
+|-----------------------|-----------------------------|---------------|--------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------|
+| **Board Composition**  | Board independence          | Percentage (%)| GRI 102-22, GRI 2-9, WEF core metrics                  | The number of independent board directors as a percentage of all directors.                                                  |
+|                       | Women on the board          | Percentage (%)| GRI 102-22, GRI 2-9, GRI 405-1, WEF core metrics       | The number of female board directors as a percentage of all directors.                                                       |
+| **Management Diversity** | Women in the management team | Percentage (%)| GRI 102-22, GRI 2-9, GRI 405-1, WEF core metrics, SASB 330 | The number of female senior management as a percentage of senior management.                                                  |
+| **Ethical Behaviour**  | Anti-corruption disclosures | Discussion and number | GRI 205-1, GRI 205-2, and GRI 205-3                | Disclosures based on GRI’s anti-corruption standards (205-1, 205-2, and 205-3).                                              |
+|                       | Anti-corruption training for employees | Number and Percentage (%)| GRI 205-2, WEF core metrics                | Number and percentage of employees who received anti-corruption training during the reporting period.                         |
+| **Certifications**    | List of relevant certifications | List       | Commonly reported metric by SGX issuers                | List all sustainability or ESG-related certifications (e.g., ISO 45000 family, BCA Green Building, LEED, ENERGY STAR).        |
+| **Alignment with Frameworks** | Alignment with GRI/TCFD/SASB/SGX-ST Listing Rules | N/A            | SGX-ST Listing Rules (Mainboard) 711A and 711B, Practice Note 7.6; SGX-ST Listing Rules (Catalist) 711A and 711B | Use recognized frameworks for sustainability reporting, providing a description of the extent of framework application.       |
+| **Assurance**         | Assurance of sustainability report | Internal/External/None | GRI 2-5, SGX-ST Listing Rules                      | Disclose whether the sustainability report has undergone assurance and specify the scope of external or internal assurance.  |
 
 
 ## Challenges in ESG Data Extraction
