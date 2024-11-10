@@ -47,9 +47,9 @@ Once the script runs successfully, it will generate several output files:
 
     | Metric                   | Value         | Unit     | Year | Comments                       |
     |--------------------------|---------------|----------|------|--------------------------------|
-   | Gender Diversity          | 50           | Male Percentage (%) | 2022 | Current employees by gender     |
-   | Gender Diversity          | 50           | Female Percentage (%) | 2022 | Current employees by gender     |
-   | Gender Diversity          | 10           | Male Percentage (%) | 2022 | New hires and turnover by gender |
+    | Gender Diversity          | 50           | Male Percentage (%) | 2022 | Current employees by gender     |
+    | Gender Diversity          | 50           | Female Percentage (%) | 2022 | Current employees by gender     |
+    | Gender Diversity          | 10           | Male Percentage (%) | 2022 | New hires and turnover by gender |
 
     This table can be included in the output section of your documentation to provide clear and structured information about the extracted ESG data.
 
