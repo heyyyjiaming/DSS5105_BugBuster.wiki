@@ -25,7 +25,7 @@ Governance criteria assess the company's leadership, internal controls, and shar
 - **Ethical Conduct**: Assessing the company’s adherence to laws and ethical standards, including anti-corruption measures.
 
 
-## SGX Metrics
+## SGX Core ESG Metrics
 
 The Singapore Exchange (SGX) has established a framework to enhance the transparency and accountability of companies in their ESG reporting. This framework aims to provide investors and stakeholders with relevant and comparable information regarding a company's sustainability practices. 
 
