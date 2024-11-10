@@ -1,5 +1,7 @@
 The process of extracting ESG information from reports involves several key steps, each designed to ensure that the data is accurately captured, standardized, and prepared for analysis. Our approach utilizes advanced tools like Llama parse, GPT to facilitate this extraction. By following this structured approach to ESG information extraction, we ensure that our data is not only accurate but also organized in a way that supports comprehensive analysis and reporting. Below are the main components of our ESG information extraction process:
 
+![](https://github.com/heyyyjiaming/DSS5105_BugBuster/blob/main/image/5105.jpg)
+
 #### 1. PDF to Text Conversion
 The first step in our extraction process is converting PDF documents into machine-readable text. We utilize **Llama Parse**, a powerful tool designed for efficient PDF parsing. This tool allows us to:
 - **Extract Text**: Convert the various formats of ESG reports into plain text, preserving the structure and context of the content.
