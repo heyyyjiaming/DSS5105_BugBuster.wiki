@@ -77,11 +77,3 @@ Our project is evaluating company's performance based on the SGX Metrics below.
 | **Certifications**    | List of relevant certifications | List       | Commonly reported metric by SGX issuers                | List all sustainability or ESG-related certifications (e.g., ISO 45000 family, BCA Green Building, LEED, ENERGY STAR).        |
 | **Alignment with Frameworks** | Alignment with GRI/TCFD/SASB/SGX-ST Listing Rules | N/A            | SGX-ST Listing Rules (Mainboard) 711A and 711B, Practice Note 7.6; SGX-ST Listing Rules (Catalist) 711A and 711B | Use recognized frameworks for sustainability reporting, providing a description of the extent of framework application.       |
 | **Assurance**         | Assurance of sustainability report | Internal/External/None | GRI 2-5, SGX-ST Listing Rules                      | Disclose whether the sustainability report has undergone assurance and specify the scope of external or internal assurance.  |
-
-
-## Challenges in ESG Data Extraction
-Common issues with extracting data from PDF reports.
-Importance of automation in data extraction and standardization.
-
-## Role of LLMs
-Introduction to Large Language Models (LLMs) and their applications in data extraction.
