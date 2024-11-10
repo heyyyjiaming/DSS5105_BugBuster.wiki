@@ -25,24 +25,19 @@ Once the script runs successfully, it will generate several output files:
 
     Global warming leading to national disasters impacting our business and infrastructure
 
-# Our Response
 
-Climate Adaptation and Infrastructure Resilience
+    # Environment
 
-Singapore Telecommunications Limited | Sustainability Report 2019
+    # Climate Change and Carbon
 
-# Environment
+    As it is important to understand our initiatives in the past and how they interrelate to our current focus and strategy going forward, we have         summarised the major actions, insights and milestones in our climate strategy and journey (see Table 1).
 
-# Climate Change and Carbon
-
-As it is important to understand our initiatives in the past and how they interrelate to our current focus and strategy going forward, we have summarised the major actions, insights and milestones in our climate strategy and journey (see Table 1).
-
-|YEAR|INITIATIVES/|RELEVANT INSIGHTS INTO|OUR ACTIONS|REPORT|
-|---|---|---|---|---|
-|2010|Progressive depth and breadth of carbon disclosure, reporting and external assurance|Understanding our carbon footprint and drivers.|Continuous refinement and validation to achieve a comprehensive view of our carbon footprint.|Sustainability Reports and CDP|
-|2013|Founding member of the Australian Business Roundtable for Disaster Resilience and Safer Communities (ABR)|Research and insights into social and economic impact of natural disasters.|Five research reports.|ABR Reports from 2013 to November 2017|
-|2015|Stakeholder and Materiality Assessment|Climate change emerged as a topic of moderate importance and moderate impact.|Mid-term energy and carbon intensity targets set for 2020 and 2030: improvement by 30% and 50% respectively. Widen depth and scope of carbon reporting to CDP for Singapore and Australia.|SR2016|
-|2016|Life Cycle Assessment|Climate change and carbon were the most material environmental issues of concern. Almost two-thirds of our carbon footprint were in our supply chain. This was highly relevant in setting science-based Scope 3 carbon reduction targets.|Environment strategy updated to strengthen focus on climate change and carbon. Climate risk and carbon assessment updated for our Sustainable Supply Chain Management framework.|SR2016|
+    |YEAR|INITIATIVES/|RELEVANT INSIGHTS INTO|OUR ACTIONS|REPORT|
+    |---|---|---|---|---|
+    |2010|Progressive depth and breadth of carbon disclosure, reporting and external assurance|Understanding our carbon footprint and drivers.|Continuous         refinement and validation to achieve a comprehensive view of our carbon footprint.|Sustainability Reports and CDP|
+    |2013|Founding member of the Australian Business Roundtable for Disaster Resilience and Safer Communities (ABR)|Research and insights into social and     economic impact of natural disasters.|Five research reports.|ABR Reports from 2013 to November 2017|
+|2015|Stakeholder and Materiality Assessment|Climate change emerged as a topic of moderate importance and moderate impact.|Mid-term energy and carbon     intensity targets set for 2020 and 2030: improvement by 30% and 50% respectively. Widen depth and scope of carbon reporting to CDP for Singapore and Australia.|SR2016|
+    |2016|Life Cycle Assessment|Climate change and carbon were the most material environmental issues of concern. Almost two-thirds of our carbon footprint were in our supply chain. This was highly relevant in setting science-based Scope 3 carbon reduction targets.|Environment strategy updated to     strengthen focus on climate change and carbon. Climate risk and carbon assessment updated for our Sustainable Supply Chain Management framework.|SR2016|
 
     ```
 
