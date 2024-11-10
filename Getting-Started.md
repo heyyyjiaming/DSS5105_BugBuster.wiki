@@ -1,7 +1,5 @@
 ## :computer: Installation
 
-Installing `uniflow` takes about 5-10 minutes if you follow the 3 steps below:
-
 1. Create a conda environment on your terminal using:
     ```
     conda create -n uniflow python=3.10 -y
