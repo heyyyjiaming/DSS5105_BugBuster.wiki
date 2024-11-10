@@ -25,6 +25,29 @@ Governance criteria assess the company's leadership, internal controls, and shar
 - **Ethical Conduct**: Assessing the company’s adherence to laws and ethical standards, including anti-corruption measures.
 
 
+## SGX Metrics
+
+The Singapore Exchange (SGX) has established a framework to enhance the transparency and accountability of companies in their ESG reporting. This framework aims to provide investors and stakeholders with relevant and comparable information regarding a company's sustainability practices. 
+
+SGX recommends several core ESG metrics that companies should consider when reporting their performance. These metrics are designed to address key areas of concern in environmental, social, and governance practices. By gathering these relevant ESG frameworks and standards, including the core metrics suggested by SGX, we can extract ESG data and store it in a standardized format. 
+
+- **Environmental Metrics**:
+  - **Greenhouse Gas Emissions**: Total emissions (Scope 1, 2, and 3) measured in CO2 equivalents.
+  - **Energy Consumption**: Total energy use across operations, including renewable energy sources.
+  - **Water Usage**: Total water withdrawal and consumption, alongside efforts for conservation.
+
+- **Social Metrics**:
+  - **Employee Turnover Rate**: Percentage of employees who leave the company over a specified period.
+  - **Training and Development**: Investments in employee training and professional development programs.
+  - **Community Engagement**: Initiatives undertaken to engage with and contribute to local communities.
+
+- **Governance Metrics**:
+  - **Board Diversity**: Composition of the board in terms of gender, age, and other diversity factors.
+  - **Executive Compensation**: Transparency and alignment of executive pay with company performance.
+  - **Shareholder Rights**: Policies and practices that protect shareholder interests and promote engagement.
+
+
+
 ## Challenges in ESG Data Extraction
 Common issues with extracting data from PDF reports.
 Importance of automation in data extraction and standardization.
