@@ -1,5 +1,3 @@
-### Example
-
 To demonstrate how to use our ESG data extraction tool, we provide two main methods: using our web interface or running the code locally. Here’s a step-by-step guide for each option:
 
 #### 1. Using Our Website
@@ -10,15 +8,37 @@ If you prefer a user-friendly approach, you can use our web application. Follow 
 
 #### 2. Running the Code Locally
 If you want more control over the extraction process, you can run our code locally. Here’s how to do it:
+- **Set up environment**: Follow the 'Get started' part to set the environment in your local machine
 - **Clone the Repository**: Start by cloning our repository to your local machine
 - **Prepare Your PDF Files**: Place your PDF reports in the directory `data/Reports` within the cloned repository.
 - **Run the Extraction Script**: Open the file `/tests/ExtractPDF/extract.py`.
   This will initiate the extraction process for all PDF files located in the `Reports` folder.
 
-- **Output Files**: Once the script runs successfully, it will generate several output files:
-  - One `.txt` file in the directory `/outputs/llama_parsed`, which contains the text extracted from your PDFs.
-  - One `.xlsx` file in the directory `/outputs/extracted_data`, which contains the extracted ESG data organized into five key features.
-  - A summary of the data will be appended in the `Summary_table` located in the `/outputs` directory.
+### Output Files
+
+Once the script runs successfully, it will generate several output files:
+
+- **One `.txt` file** in the directory `/outputs/llama_parsed`, which contains the text extracted from your PDFs.
+  - **Example Output**: 
+    ```
+    Company XYZ reported a 20% reduction in carbon emissions in 2023...
+    ```
+
+- **One `.xlsx` file** in the directory `/outputs/extracted_data`, which contains the extracted ESG data organized into five key features.
+  - **Example Output**: 
+    | Metric Type | Value       | Source               | Year | Comments                       |
+    |-------------|-------------|----------------------|------|--------------------------------|
+    | Emissions   | 2000 tons   | Company XYZ Report    | 2023 | Reduced from 2500 tons        |
+    | Water Use   | 150,000 L   | Company XYZ Report    | 2023 | Improved efficiency            |
+
+- **A summary of the data** will be appended in the `Summary_table.xlsx` located in the `/outputs` directory.
+  - **Example Output**: 
+    | Metric       | Total Value | Year |
+    |--------------|-------------|------|
+    | Total Emissions | 2000 tons   | 2023 |
+    | Total Water Use | 150,000 L   | 2023 |
+
+These output files provide a comprehensive view of the ESG data extracted from the reports, making it easy to analyze and report on sustainability metrics.
 
 #### 3. extract.py Main Functionality
 The `extract.py` script is the main driver of the extraction process. It:
