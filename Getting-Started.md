@@ -27,13 +27,6 @@ Installing `uniflow` takes about 5-10 minutes if you follow the 3 steps below:
         OPENAI_API_KEY=YOUR_API_KEY
         ```
 
-    - (Optional) If you are running the `HuggingfaceModelFlow`, you will also need to install the `transformers`, `accelerate`, `bitsandbytes`, `scipy` libraries:
-        ```
-        pip3 install transformers accelerate bitsandbytes scipy
-        ```
-    - (Optional) If you are running the `LMQGModelFlow`, you will also need to install the `lmqg` and `spacy` libraries:
-        ```
-        pip3 install lmqg spacy
         ```
 
 Congrats you have finished the installation!
