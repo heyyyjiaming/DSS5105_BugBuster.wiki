@@ -31,10 +31,10 @@ Installing `uniflow` takes about 5-10 minutes if you follow the 3 steps below:
  - Login and get an Open AI api-key from [**https://platform.openai.com/settings/organization/api-keys ↗**](https://platform.openai.com/settings/organization/api-keys).
    
 - (Optional) If you are running on your computer, you can set up your OpenAI API key first. To do so, create a `.env` file in 'D:/apikeys/.env' Then add the following line to the `.env` file:
-        ```
-        OPENAI_API_KEY = sk-.....
-        LLAMA_API_KEY = llx-....
-        ```
+     ```
+     OPENAI_API_KEY = sk-.....
+     LLAMA_API_KEY = llx-....
+     ```
 
 
 Congrats you have finished the installation!
