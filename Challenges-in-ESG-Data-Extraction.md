@@ -1,8 +1,8 @@
-Extracting ESG data from reports, particularly in formats such as PDFs, presents several challenges that can impact the quality and usability of the data. Our group aims to handle those challenge proprely. Here are some key challenges faced during ESG data extraction:
+Extracting ESG data from reports, particularly in formats such as PDFs, presents several challenges that can impact the quality and usability of the data. Our group aims to handle these challenges properly through a comprehensive approach to make our app more pratical and user friendly. Here are some key challenges faced during ESG data extraction:
 
 #### 1. Data Structure
 The structure of ESG data can vary significantly across different reports and formats. Common issues include:
-- **Inconsistent Formatting**: ESG data may be presented in various formats (tables, bullet points, paragraphs), making it difficult to standardize extraction.
+- **Inconsistent Formatting**: ESG data may be presented in various formats (tables, bullet points, paragraphs), making it difficult to standardize extraction. We use LLM to transfer those extracted esg contents to a standard format for future analysis.
 - **Nested Information**: Important data may be nested within other content, complicating extraction processes.
 
 #### 2. Missing Values
@@ -22,6 +22,5 @@ ESG data often uses different units of measurement, which can complicate compari
 
 #### 5. LLM Settings
 Using Large Language Models (LLMs) for data extraction introduces its own set of challenges:
-- **Model Fine-Tuning**: LLMs may require fine-tuning on specific ESG datasets to improve accuracy in understanding and extracting relevant information.
-- **Contextual Understanding**: Ensuring that the model can accurately interpret context and nuances in ESG reporting language is crucial for effective extraction.
+- **Contextual Understanding**: Ensuring that the model can accurately interpret context and nuances in ESG reporting language is crucial for effective extraction. Our group put much effort to train the model to get consistent output results.
 - **Performance Evaluation**: Assessing the performance of the LLM in terms of precision and recall can be complex, particularly when dealing with diverse and unstructured data.
